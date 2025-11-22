@@ -36,6 +36,7 @@ On error, returns NULL.
 ### void Arena_flush(Arena_ptr arena);
 Flushes\* all allocations from arena, so it can be reused without having to destroy it and create a new one.  
 Pointers to memory in the arena become invalid.  
+*\*In the current implementation, only the head node of the linked list of arenas is flushed. This is not something you need to think about.*   
 
 ### void Arena_print(Arena_ptr arena);
 Pretty-print the contents of the memory in the arena.  
