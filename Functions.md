@@ -1,5 +1,5 @@
 ### Arena_ptr Arena_create(size_t size);
-Creates and returns an arena, with `size` bytes.  
+Creates and returns an arena, with an initial block size of `size` bytes. Note that you may allocate more memory in the arena than specified by `size`.  
 On error, returns NULL.  
   
 ### void Arena_destroy(Arena_ptr arena);
